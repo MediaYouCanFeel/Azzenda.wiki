@@ -26,3 +26,6 @@ Azzenda's Events module can invite guests in two different ways - by selecting s
 
 ### Additional Guest Selection
 **Additional** guests can be thought of as "filling in" the rest of the event. The event creator will select a [Group](/JohnBarton27/Azzenda/wiki/Groups) to pick people from, and then specify the number of people required from that group. Once again, from our film example, the event creator could request "3 Audio Producers", "4 Production Assistants", "1 Camera Operator", etc.
+
+## Event Requests and Events
+Event Requests are different from Events. Upon the completion of the "Create an Event" form, an Event Request is created, not an Event. One Event Request is created for each user invited. These Event Requests are what trigger notifications to be sent to each invited member, and contain information like "proposed start date", "proposed start time", "user's PMC", etc.
