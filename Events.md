@@ -19,6 +19,8 @@ Name | Type | Description
 ## Scheduling Events
 Azzenda schedules events based on the known and interpreted availability of potential guests. When creating an event, the event "host" can specify both "required" guests and "additional" guests.
 
+_See Creating an Event for more details_
+
 ### Required Guests
 **Required** guests are specific individuals that are required to be at the event. Their attendance is a top priority for the scheduler. These guests are the first to be notified of a potential event date, and their responses (either accepting or rejecting the event invite) determine whether or not the event will be scheduled at a certain time.
 
