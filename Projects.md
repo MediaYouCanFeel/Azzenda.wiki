@@ -1,4 +1,4 @@
-The Projects [module](/JohnBarton27/Azzenda/wiki/Modules) within [Azzenda](/JohnBarton27/Azzenda/) keeps an organization's Projects organized by keeping all of a Project's [Events](/JohnBarton27/Azzenda/wiki/Events), [Posts](/JohnBarton27/Azzenda/wiki/Messages#posts), [Tasks](/JohnBarton27/Azzenda/wiki/Tasks), and more in one easy-to-find location.
+The Projects [module](/JohnBarton27/Azzenda/wiki/Modules) within [Azzenda](/JohnBarton27/Azzenda/) keeps an organization's Projects organized by keeping all of a Project's [Events](/JohnBarton27/Azzenda/wiki/Events), [Posts](/JohnBarton27/Azzenda/wiki/Messages#posts), [Tasks](/JohnBarton27/Azzenda/wiki/Tasks), and more in one easy-to-find location. The Projects module uses [Project Objects](/JohnBarton27/Azzenda/wiki/Project-Objects).
 
 Similar to the "Hosts" of an Event, each Project can have one or more members in special roles, which are recognized on the main page of that Project. These could include "Product Owner" and, in the case of a video production organization, a "Director", "Head Writers", "Lead Actress", etc. These roles are completely customizable on a per-project basis.
 
