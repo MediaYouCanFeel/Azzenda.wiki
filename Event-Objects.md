@@ -1,4 +1,4 @@
-[Azzenda](/JohnBarton27/Azzenda/)'s Event Objects are managed through the [Event](/JohnBarton27/Azzenda/wiki/Events) [module](/JohnBarton27/Azzenda/wiki/Module).
+[Azzenda](/JohnBarton27/Azzenda/)'s Event Objects are managed through the [Event](/JohnBarton27/Azzenda/wiki/Events) [module](/JohnBarton27/Azzenda/wiki/Modules).
 
 The "Event" object contains the following fields:
 
