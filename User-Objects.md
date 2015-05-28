@@ -16,3 +16,4 @@ Name | Type | Description
 `eventsAttended` | _Array of Events_ | List of all [Events](/JohnBarton27/Azzenda/wiki/Events) user has attended (past)
 `eventsUpcoming` | _Array of Events_ | List of all Events user has accepted invitations for (future)
 `projectsIn` | _Array of Projects_ | List of all [Projects](/JohnBarton27/Azzenda/wiki/Projects) user is attached to
+`admin` | _Boolean_ | True if user is an admin, else false
