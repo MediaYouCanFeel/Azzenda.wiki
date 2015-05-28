@@ -1,3 +1,4 @@
+## Modules
 * [Events](/JohnBarton27/Azzenda/wiki/Events)
 * [Roster](/JohnBarton27/Azzenda/wiki/Roster)
 * [Messages](/JohnBarton27/Azzenda/wiki/Messages)
