@@ -1,0 +1,1 @@
+The Projects [module](/JohnBarton27/Azzenda/wiki/Modules) within [Azzenda](/JohnBarton27/Azzenda/) keeps an organization's Projects organized by keeping all of a Project's Events, Posts, Tasks, and more in one easy-to-find location.
