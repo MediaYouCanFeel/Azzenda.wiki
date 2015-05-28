@@ -1,0 +1,1 @@
+This page describes the process of Creating an Event in [Azzenda](/JohnBarton27/Azzenda) using the [Events](/JohnBarton27/Azzenda/wiki/Events) [module](/JohnBarton27/Azzenda/wiki/Modules).
