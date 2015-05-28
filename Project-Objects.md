@@ -1,4 +1,4 @@
-[Azzenda](/JohnBarton27/Azzenda/)'s Project Objects are managed through the [Project](/JohnBarton27/Azzenda/wiki/Projects) [module](/JohnBarton27/Azzenda/wiki/Module).
+[Azzenda](/JohnBarton27/Azzenda/)'s Project Objects are managed through the [Project](/JohnBarton27/Azzenda/wiki/Projects) [module](/JohnBarton27/Azzenda/wiki/Modules).
 
 The "Project" object contains the following fields:
 
