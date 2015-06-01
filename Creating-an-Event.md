@@ -18,6 +18,12 @@ A **Fixed** date/time event is an event that will be scheduled for a specific da
 
 A **Range** date/time event will be scheduled within a certain range of dates and times (supplied by the creator). The final scheduling of a **Range** date/time event will be based on the availability of users invited. This is commonly used for setting up meetings or internal film shoots, etc.
 
+Wireframes are shown below:
+<br>
+<img src="https://cloud.githubusercontent.com/assets/4752520/7913745/5684085c-0840-11e5-8b09-106dd469d0d4.png" alt="Info - Fixed Date" width="500"/>
+<br>
+<img src="https://cloud.githubusercontent.com/assets/4752520/7913747/56c98f44-0840-11e5-9691-fdbc865f809f.png" alt="Info - Range Date" width="500"/>
+
 ## Step 2: Selecting Guests
 Azzenda's Events module can invite guests in two different ways - by selecting specific **Required** guests, or by selecting certain "groupings" of possible **Additional** guests. Event creators can use one or both methods of selecting guests when creating an event.
 
@@ -26,6 +32,13 @@ Azzenda's Events module can invite guests in two different ways - by selecting s
 
 ### Additional Guest Selection
 **Additional** guests can be thought of as "filling in" the rest of the event. The event creator will select a [Group](/JohnBarton27/Azzenda/wiki/Groups) to pick people from, and then specify the number of people required from that group. Once again, from our film example, the event creator could request "3 Audio Producers", "4 Production Assistants", "1 Camera Operator", etc.
+
+Wireframes are shown below:
+
+<br>
+<img src="https://cloud.githubusercontent.com/assets/4752520/7913746/56c8d2b6-0840-11e5-9e54-958a7e8aebd9.png" alt="Invitations" width="500"/>
+<br>
+<img src="https://cloud.githubusercontent.com/assets/4752520/7913748/56d7863a-0840-11e5-9cdd-e3a821c9e117.png" alt="Review" width="500"/>
 
 ## Event Requests and Events
 Event Requests are different from Events. Upon the completion of the "Create an Event" form, an Event Request is created, not an Event. One Event Request is created for each user invited. These Event Requests are what trigger notifications to be sent to each invited member, and contain information like "proposed start date", "proposed start time", "user's PMC", etc.
