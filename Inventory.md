@@ -1,0 +1,5 @@
+The Inventory [module](/MediaYouCanFeel/Azzenda/wiki/Modules) within [Azzenda](/MediaYouCanFeel/Azzenda/) manages internal resources for an organization. The Groups module uses [Resource Objects](/MediaYouCanFeel/Azzenda/wiki/Resource-Object).
+
+The Inventory module allows Users to reserve resources for [Events](/MediaYouCanFeel/Azzenda/wiki/Events). Users can "check out" various resources from the Inventory for Events. 
+
+To simplify things and save time, the Inventory module also allows Users to check out "packages" of resources - essentially, "packages" are groups of resources to simplify the "check out" process. For example, one "package" for a video production organization would be an "Audio Package" containing an audio recorder, a microphone, a boom pole, an XLR cable, headphones, and extra batteries. This drastically cuts down on the number of clicks required to get the resources necessary for the success of an event, and also helps make sure nothing is forgotten.
