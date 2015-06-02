@@ -1,4 +1,4 @@
-The Messages [module](/JohnBarton27/Azzenda/wiki/Modules) in [Azzenda](/JohnBarton27/Azzenda) allows users to receive and respond to notifications and posts both from within the application and with their preferred method of communication.
+The Messages [module](/JohnBarton27/Azzenda/wiki/Modules) in [Azzenda](/JohnBarton27/Azzenda) allows users to receive and respond to notifications and posts both from within the application and with their preferred method of communication. This module uses [Message Objects](/MediaYouCanFeel/Azzenda/wiki/Message-Objects).
 
 ## Preferred Method of Communication
 Each user can set their own "Preferred Method of Communication" (PMC). Current choices for PMCs are "Text" and "Email". By selecting either "Text" or "Email", users can have their Azzenda notifications forwarded to them via either text message or email. Both text and email will contain the same information - the description of the notification, along with a link to Azzenda to allow the user to quickly and easily respond to the notification.
