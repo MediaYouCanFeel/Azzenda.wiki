@@ -1,0 +1,1 @@
+The Tasks [module](/MediaYouCanFeel/Azzenda/wiki/Modules) in [Azzenda](/MediaYouCanFeel/Azzenda/) is used for keeping track of an organization's tasks.
