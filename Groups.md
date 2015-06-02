@@ -1,0 +1,5 @@
+The Groups [module](/MediaYouCanFeel/Azzenda/wiki/Modules) within [Azzenda](/MediaYouCanFeel/Azzenda/) puts [Users](/MediaYouCanFeel/Azzenda/wiki/User-Objects) into various groups in order to simplify sending [Messages](/MediaYouCanFeel/Azzenda/wiki/Messages), [Event](/MediaYouCanFeel/Azzenda/wiki/Events) invites, etc., to multiple users. The Groups module uses [Group Objects](/MediaYouCanFeel/Azzenda/wiki/Group-Object).
+
+The Groups module can be used to essentially split users into different groups based on "skill sets". For instance, some of these groups could be "Actors", "Directors", "Writers", "Editors", etc. Each user can be in multiple groups as well - a user can be both an "Actor" and a "Writer".
+
+All users are automatically placed into the "All Members" group upon creation. This group is useful for sending Messages to the entire organization or for inviting all members to an organization-wide meeting.
