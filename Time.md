@@ -1,0 +1,1 @@
+The Time [module](/MediaYouCanFeel/Azzenda/wiki/Modules) in [Azzenda](/MediaYouCanFeel/Azzenda/) is used for keeping track of time spent by members of the organization.
