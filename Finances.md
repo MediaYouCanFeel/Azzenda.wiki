@@ -8,9 +8,8 @@ The Pipeline Visualization clearly illustrates where money is going and where mo
 
 Expenses are shown in a pipeline that starts underneath the "Present Situation" line and extends downward (oldest expenses are shown at the bottom).
 
-This illustration clearly shows (in a side-by-side manner) which incomes have been spent on which expenses.
 <img src="https://cloud.githubusercontent.com/assets/4752520/7965875/4e28ef6a-09ee-11e5-85a2-e113e4a25e1c.PNG" alt="Info - Range Date" width="500"/>
-
+This illustration clearly shows (in a side-by-side manner) which incomes have been spent on which expenses, with incomes on the left and expenses on the right.
 
 ### Bucket Visualization
 The Bucket Visualization allows users to "spend" money from incomes on expenses. It is similar to the Pipeline visualization except that the user chooses which incomes are spent on which expenses.
