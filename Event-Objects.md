@@ -7,6 +7,7 @@ Name | Type | Required | Description
 `name` | _String_ | Yes | The name of the event
 `description` | _String_ | Yes | Details about the event
 `project` | _Project_ | No | The project associated with the event
+`fixedDate` | _Boolean_ | Yes | Tells if fixed (true) or range (false)
 `scheduledDateTimeRange.startDateTime` | _Date_ | No | The scheduled start date/time of the event
 `scheduledDateTimeRange.endDateTime` | _Date_ | No | The scheduled end date/time of the event
 `scheduledDateTimeRange.length` | _String_ | No | The formatted length of the event ("3 days, 4 hours, and 5 minutes")
