@@ -20,7 +20,7 @@ Name | Type | Required | Description
 `''.length` | _Number_ | No | The length in milliseconds of the event
 `location` | _String_ | Yes | The location of the event
 `type` | _String_ | Yes | The type of event ("_Training Session_", "_Film Shoot_", etc.)
-`guests.users` | _ObjectArray_ | No | users who have been invited and their statuses, etc.
+`''.users` | _ObjectArray_ | No | users who have been invited and their statuses, etc.
 `''.users` | _UserRef_ | No | invited user ref
 `''.status` | _String_ | No | user's status ('Attending', 'Pending', 'Declined')
 `''.parameters` | _StringArray_ | No | user scheduling parameters, such as 'required'
