@@ -8,16 +8,20 @@ Name | Type | Required | Description
 `description` | _String_ | Yes | Details about the event
 `project` | _Project_ | No | The project associated with the event
 `fixedDate` | _Boolean_ | Yes | Tells if fixed (true) or range (false)
-`scheduledDateTimeRange.startDateTime` | _Date_ | No | The scheduled start date/time of the event
-`scheduledDateTimeRange.endDateTime` | _Date_ | No | The scheduled end date/time of the event
-`scheduledDateTimeRange.length` | _String_ | No | The formatted length of the event ("3 days, 4 hours, and 5 minutes")
-`requestedDateTimeRange.DateTimes` | _Array_ | Yes | An array of date/time ranges used for scheduling, in order of preference
-`requestedDateTimeRange.DateTimes.start` | _Date_ | Yes | The requested start date/time of the event (may either correspond to a fixed date or a range)
-`requestedDateTimeRange.DateTimes.end` | _Date_ | Yes | The requested end date/time of the event (may either correspond to a fixed date or a range)
-`requestedDateTimeRange.parameters` | _StringArray_ | Yes | An array of parameters defining how the requested dates will be used in the scheduling process. First string should be either 'date','time', or 'dateTime', second string should be either 'fixed','range', or 'exception'
-`requestedDateTimeRange.length` | _Number_ | No | The length in milliseconds of the event
+`scheduledDateTimeRange` | _Object_ | No | The currently scheduled Date/Time range
+`''.startDateTime` | _Date_ | No | The scheduled start date/time of the event
+`''.endDateTime` | _Date_ | No | The scheduled end date/time of the event
+`''.length` | _String_ | No | The formatted length of the event ("3 days, 4 hours, and 5 minutes")
+`requestedDateTimeRange` | _Object_ | Yes | The requested Date/Time ranges
+`''.DateTimes` | _Array_ | Yes | An array of date/time ranges used for scheduling, in order of preference
+`''.''.start` | _Date_ | Yes | The requested start date/time of the event (may either correspond to a fixed date or a range)
+`''.''.end` | _Date_ | Yes | The requested end date/time of the event (may either correspond to a fixed date or a range)
+`''.''.parameters` | _StringArray_ | Yes | An array of parameters defining how the requested dates will be used in the scheduling process. First string should be either 'date','time', or 'dateTime', second string should be either 'fixed','range', or 'exception'
+`''.length` | _Number_ | No | The length in milliseconds of the event
 `location` | _String_ | Yes | The location of the event
 `type` | _String_ | Yes | The type of event ("_Training Session_", "_Film Shoot_", etc.)
-`guests.users` | _Array of Users_ | No | List of all users who have been invited
-`guests.status` | _Array of Users_ | No | List of each user's status ('Attending', 'Pending', 'Declined')
+`guests.users` | _ObjectArray_ | No | users who have been invited and their statuses, etc.
+`''.users` | _UserRef_ | No | invited user ref
+`''.status` | _String_ | No | user's status ('Attending', 'Pending', 'Declined')
+`''.parameters` | _StringArray_ | No | user scheduling parameters, such as 'required'
 
