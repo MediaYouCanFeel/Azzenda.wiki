@@ -11,12 +11,13 @@ Name | Type | Required | Description
 `scheduledDateTimeRange.startDateTime` | _Date_ | No | The scheduled start date/time of the event
 `scheduledDateTimeRange.endDateTime` | _Date_ | No | The scheduled end date/time of the event
 `scheduledDateTimeRange.length` | _String_ | No | The formatted length of the event ("3 days, 4 hours, and 5 minutes")
-`requestedDateTimeRange.startDateTime` | _Date_ | Yes | The requested start date/time of the event (may either correspond to a fixed date or a range)
-`requestedDateTimeRange.endDateTime` | _Date_ | Yes | The requested end date/time of the event (may either correspond to a fixed date or a range)
-`requestedDateTimeRange.length` | _String_ | No | The formatted length of the requested event ("3 days, 4 hours, and 5 minutes")
-`requestedDateTimeRange.parameters` | _StringArray_ | Yes | An array of parameters defining how the requested dates will be used in the scheduling process (Currently, array should only have one value, either "fixed", or "range")
+`requestedDateTimeRange.DateTimes` | _Array_ | Yes | An array of date/time ranges used for scheduling, in order of preference
+`requestedDateTimeRange.DateTimes.start` | _Date_ | Yes | The requested start date/time of the event (may either correspond to a fixed date or a range)
+`requestedDateTimeRange.DateTimes.end` | _Date_ | Yes | The requested end date/time of the event (may either correspond to a fixed date or a range)
+`requestedDateTimeRange.parameters` | _StringArray_ | Yes | An array of parameters defining how the requested dates will be used in the scheduling process. First string should be either 'date','time', or 'dateTime', second string should be either 'fixed','range', or 'exception'
+`requestedDateTimeRange.length` | _Number_ | No | The length in milliseconds of the event
 `location` | _String_ | Yes | The location of the event
 `type` | _String_ | Yes | The type of event ("_Training Session_", "_Film Shoot_", etc.)
 `guests.users` | _Array of Users_ | No | List of all users who have been invited
-`guests.status` | _Array of Users_ | No | List of each user's status ("Accepted", "Pending", etc.)
+`guests.status` | _Array of Users_ | No | List of each user's status ('Attending', 'Pending', 'Declined')
 
