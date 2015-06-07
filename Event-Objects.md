@@ -24,4 +24,5 @@ Name | Type | Required | Description
 `''.users` | _UserRef_ | No | invited user ref
 `''.status` | _String_ | No | user's status ('Attending', 'Pending', 'Declined')
 `''.parameters` | _StringArray_ | No | user scheduling parameters, such as 'required'
+`''scheduleParameters` | _StringArray_ | No | Other scheduling parameters, probably for things like prioritizing new members or something like that
 
