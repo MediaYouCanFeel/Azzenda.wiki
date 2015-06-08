@@ -1,4 +1,4 @@
-Build 0.2 included the following main changes:
+[Build](/MediaYouCanFeel/Azzenda/wiki/Builds) 0.2 included the following main changes:
 
 ## "Splash" Page
 A "Splash" page was added:
