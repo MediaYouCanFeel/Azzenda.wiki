@@ -1,0 +1,15 @@
+[Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
+
+## [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)
+_alpha_
+
+**Release Date**: 06/7/15
+
+**Main Changes**: Added "Splash" page for non-signed-in viewers. Continued working on "Create Events" modal.
+
+## Build 0.1
+_alpha_
+
+**Release Date**: 05/31/15
+
+**Main Changes**: Initial release of the Azzenda team management application. Includes (non-working) Dashboard and Events page, along with a modal for creating Events (also non-working).
