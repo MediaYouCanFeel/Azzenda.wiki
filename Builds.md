@@ -1,5 +1,12 @@
 [Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
 
+## [Build 0.3](/MediaYouCanFeel/Azzenda/wiki/Build-0.3) [UPCOMING]
+_alpha_
+
+**Release Date** (_planned_): 06/14/15
+
+**Main Changes** (_planned_): TBD
+
 ## [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)
 _alpha_
 
