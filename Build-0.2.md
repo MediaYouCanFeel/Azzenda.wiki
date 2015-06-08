@@ -1,5 +1,6 @@
-[Build](/MediaYouCanFeel/Azzenda/wiki/Builds) 0.2 included the following main changes:
+Build 0.2 is an [Azzenda](/MediaYouCanFeel/Azzenda) [Build](/MediaYouCanFeel/Azzenda/wiki/Builds) released on June 7, 2015.
 
+# Main Changes
 ## "Splash" Page
 A "Splash" page was added:
 
@@ -27,3 +28,12 @@ A majority of the front-end development time for this build was spent on this mo
 
 <img src="https://cloud.githubusercontent.com/assets/4752520/8037168/5618fcb2-0dca-11e5-835a-fe8f2cb5ce6f.jpg" alt="Create Event Modal - Range Date" width="500"/>
 Switching the Date/Time mode from "Fixed" to "Range" via a radio button selection switches the modal to this view. There are now 2 datepickers and 2 timepickers, used to set the "Earliest" and "Latest" date for an event to be scheduled, as well as an "Earliest" and "Latest" time for the event to be scheduled on a date that fits within the given date range (_See [Creating an Event](/MediaYouCanFeel/Azzenda/wiki/Creating-an-Event) for more information on this workflow_).
+
+## Domain
+The app is now accessible at [http://azzenda.com:3333](http://azzenda.com:3333).
+
+# Next Steps
+The next upcoming features (over the next build or two) will be:
+* Adding dropdowns for "Type" and "Project" in the "Create Event" modal
+* Create the "Invitations" page for the "Create Event" modal
+* Remove hardcoded "Event" sections from the "Dash" and "Events" page and replace them with real data, accessible from the backend
