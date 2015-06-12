@@ -11,3 +11,4 @@ Name | Type | Description
 `usersAttached` | _Array of Users_ | List of [Users](/JohnBarton27/Azzenda/wiki/User-Objects) attached to the Project
 `owner` | _User_ | User who "owns" the project
 `specialUsers` | _Hashmap [User, String]_ | Users who have special roles in the Project ("Director", "Writer", "Lead Actress", etc.)
+`isArchived` | _boolean_ | True if project has been "archived", false if still  "active"
