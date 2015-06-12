@@ -1,4 +1,4 @@
-[Build](/MediaYouCanFeel/Azzenda/wiki/Build) 0.3 is expected to include the following main changes:
+[Build](/MediaYouCanFeel/Azzenda/wiki/Build) 0.3 will be released on June 14, 2015, and is expected to include the following main changes:
 
 # Main Changes
 
