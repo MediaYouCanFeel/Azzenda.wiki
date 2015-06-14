@@ -19,6 +19,9 @@ Shades of teal:
 * 006868
 * 004F4F (darkest)
 
+### Uses
+Teal is used in the title bar and a variety of buttons within Azzenda.
+
 ## Shades of Blue
 The base shade of blue used is 0F368F
 
@@ -28,6 +31,9 @@ Shades of blue:
 * **0F368F** (base)
 * 0A2A74
 * 051F59 (darkest)
+
+### Uses
+Blue is used to indicate links within Azzenda.
 
 ## Shades of Yellow
 The base shade of yellow used is D58E00
