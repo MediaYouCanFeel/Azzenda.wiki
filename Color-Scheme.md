@@ -45,6 +45,9 @@ Shades of yellow:
 * AE7400
 * 845800 (darkest)
 
+### Uses
+Azzenda uses yellow for submission buttons and other related functions.
+
 ## Shades of Orange
 The base shade of orange used is D56100
 
