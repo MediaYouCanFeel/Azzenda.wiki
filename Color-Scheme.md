@@ -54,3 +54,6 @@ Shades of orange:
 * **D56100** (base)
 * AE4F00
 * 843C00 (darkest)
+
+### Uses
+Orange is used to signify admin-only or other "elevated" privileges. For instance, the host of an event may see additional options displayed in orange that other guests don't have access to.
