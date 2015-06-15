@@ -4,6 +4,10 @@ _Previous Build: [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2) | Next Bui
 
 # Main Changes
 
+## Color Scheme
+A 4-color [color scheme](/MediaYouCanFeel/Azzenda/wiki/Color-Scheme) was added to the site, shown below:
+![azzendacolorscheme](https://cloud.githubusercontent.com/assets/4752520/8150086/a67a93a8-12a9-11e5-8210-3bddd456d04d.JPG)
+
 ## Events Module
 The Events module continues to be the one with the most changes in this build. 
 
