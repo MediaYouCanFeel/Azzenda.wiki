@@ -1,3 +1,6 @@
+_Previous Build: [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)_
+_Next Build: [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.4)_
+
 [Build](/MediaYouCanFeel/Azzenda/wiki/Builds) 0.3 was released on June 14, 2015, and included the following main changes:
 
 # Main Changes
