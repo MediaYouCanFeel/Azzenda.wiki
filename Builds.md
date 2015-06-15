@@ -1,11 +1,19 @@
 [Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
 
-## [Build 0.3](/MediaYouCanFeel/Azzenda/wiki/Build-0.3) [UPCOMING]
+## [Build 0.4](/MediaYouCanFeel/Azzenda/wiki/Build-0.4) [UPCOMING]
 _alpha_
 
-**Release Date** (_planned_): 06/14/15
+**Release Date** (_planned_): 06/21/15
 
 **Main Changes** (_planned_): TBD
+
+
+## [Build 0.3](/MediaYouCanFeel/Azzenda/wiki/Build-0.3)
+_alpha_
+
+**Release Date**: 06/14/15
+
+**Main Changes** : Added color scheme, completed "Create Event" modal, connected to Social Media accounts
 
 ## [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)
 _alpha_
