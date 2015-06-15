@@ -1,4 +1,4 @@
-_Previous Build: Build 0.1 | Next Build: [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)_
+_Previous Build: Build 0.1 | Next Build: [Build 0.3](/MediaYouCanFeel/Azzenda/wiki/Build-0.3)_
 
 Build 0.2 is an [Azzenda](/MediaYouCanFeel/Azzenda) [Build](/MediaYouCanFeel/Azzenda/wiki/Builds) released on June 7, 2015.
 
