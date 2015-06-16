@@ -136,7 +136,7 @@ The _All Members_ Group should have been automatically created and all members s
 
 **Lawyers**: Saul Goodman
 
-**Men**: Walter White, Jesse Pinkman, Saul Goodman, Gustavo Fring, Mike Ehrmantraut
+**Men**: Walter White, Jesse Pinkman, Saul Goodman, Gustavo Fring, Mike Ehrmantraut, Hank Schrader
 
 **Women**: Skyler White, Marie Schrader
 
