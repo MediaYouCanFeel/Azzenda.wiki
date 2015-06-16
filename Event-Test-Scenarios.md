@@ -4,6 +4,7 @@ The following are test cases for [Azzenda](/MediaYouCanFeel/Azzenda/)'s [Events]
 These tests will use Protractor, a front-end testing tool that can run entire scenarios. These tests assume the [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests) have been run.
 
 **Creating an Event (Fixed Date, 2 Required Users)**
+
 We want to create an Event with a Fixed Date and 2 Required Users, meaning that we already know the date and time we want the event to take place and there will be two specific people required to attend. After ensuring we are logged in as Gustavo Fring, We create this Event with the following parameters:
 
 Field | Value 
