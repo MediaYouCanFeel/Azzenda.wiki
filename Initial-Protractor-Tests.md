@@ -145,24 +145,19 @@ Including _All Members_, there should now be 6 Groups.
 ## Creating Projects
 Create the following Projects:
 
-**Gus Fring's Meth Empire**
-
-**Operation Crystal Blue**
-
-**Cure Walt's Cancer**
+* Gus Fring's Meth Empire
+* Operation Crystal Blue
+* Cure Walt's Cancer
 
 There should now be 3 Projects created.
 
 ## Creating Event Types
 Create the following Event Types:
 
-**Meeting**
-
-**Cooking Session**
-
-**Party**
-
-**Breakfast**
+* Meeting
+* Cooking Session
+* Party
+* Breakfast
 
 There should now be 4 Event Types.
 
