@@ -1,4 +1,4 @@
-The "Events" [module](/JohnBarton27/Azzenda/wiki/Modules) in [Azzenda](/JohnBarton27/Azzenda) is built for scheduling events for an organization. This module uses [Event Objects](/JohnBarton27/Azzenda/wiki/Event-Objects).
+The "Events" [module](/JohnBarton27/Azzenda/wiki/Modules) in [Azzenda](/JohnBarton27/Azzenda) is built for scheduling events for an organization. This module uses [Event Objects](/JohnBarton27/Azzenda/wiki/Event-Objects). This module is tested using the [Event Test Scenarios](/JohnBarton27/Azzenda/wiki/Event-Test-Scenarios).
 
 Note that "Event Requests" are different than "Events" and use different objects/fields.
 
