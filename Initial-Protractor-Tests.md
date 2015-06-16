@@ -63,7 +63,7 @@ Field | Value
 `phoneProvider` | Verizon
 `emailAddress` | manager@lospollos.com
 `pmc` | email
-`admin` | false
+`admin` | true
 
 
 _Marie Schrader_
