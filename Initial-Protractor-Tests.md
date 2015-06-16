@@ -95,4 +95,76 @@ Field | Value
 `pmc` | email
 `admin` | false
 
-This gives us a total of 6 users in the system.
+
+_Mike Ehrmantraut_
+
+Field | Value 
+---|---
+`firstName` | Mike
+`lastName` | Ehrmantraut
+`phone1` | 505
+`phone2` | 555
+`phone3` | 1134
+`phoneProvider` | T-Mobile
+`emailAddress` | ilovekaylee@imaboss.com
+`pmc` | email
+`admin` | false
+
+
+_Hank Schrader_
+
+Field | Value 
+---|---
+`firstName` | Hank
+`lastName` | Schrader
+`phone1` | 505
+`phone2` | 555
+`phone3` | 2257
+`phoneProvider` | T-Mobile
+`emailAddress` | asacschrader@abqdea.com
+`pmc` | email
+`admin` | false
+
+This gives us a total of 8 users in the system.
+
+## Creating/Assigning Groups
+The _All Members_ Group should have been automatically created and all members should have been added to that Group upon creation. The follow Groups should now be created (and the subsequent members added to each Group):
+
+**White Family Members**: Walter White, Skyler White, Marie Schrader, Hank Schrader
+
+**Meth Cooks**: Walter White, Jesse Pinkman
+
+**Lawyers**: Saul Goodman
+
+**Men**: Walter White, Jesse Pinkman, Saul Goodman, Gustavo Fring, Mike Ehrmantraut
+
+**Women**: Skyler White, Marie Schrader
+
+Including _All Members_, there should now be 6 Groups.
+
+## Creating Projects
+Create the following Projects:
+
+**Gus Fring's Meth Empire**
+
+**Operation Crystal Blue**
+
+**Cure Walt's Cancer**
+
+There should now be 3 Projects created.
+
+## Creating Event Types
+Create the following Event Types:
+
+**Meeting**
+
+**Cooking Session**
+
+**Party**
+
+**Breakfast**
+
+There should now be 4 Event Types.
+
+
+This should complete the initial set-up for testing.
