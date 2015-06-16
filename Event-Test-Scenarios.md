@@ -20,3 +20,8 @@ Field | Value
 `requiredGuests` | Walter White, Jesse Pinkman
 
 This should send invitations to Walter White, Jesse Pinkman, and Gustavo Fring.
+
+
+**Creating an Event (Fixed Date, Required & Additional Guests)**
+
+We want to create an Event with a Fixed Date and Additional Guests, meaning that we have an exact date and time in mind for the Event, have one specific person who must be there, and must have other guests (who could be anyone). After logging in as S
