@@ -1,5 +1,19 @@
 The following are test cases for [Azzenda](/MediaYouCanFeel/Azzenda/)'s [Events](/MediaYouCanFeel/Azzenda/wiki/Events) [module](/MediaYouCanFeel/Azzenda/wiki/Modules).
 
+Things to be tested:
+* Creating an Event with varying parameters:
+ * Fixed Date/Range Date
+ * 1 Required Guest
+ * 2 or more Required Guests
+ * 1 Additional Guest from 1 Pool
+ * 2 or more Additional Guests from 1 Pool
+ * 1 Additional Guest from 1 Pool, 1 Additional Guest from a separate pool
+ * 2 or more Additional Guests from 1 Pool, 2 or more Additional Guests from a separate pool
+ * All combinations of the "Required" and "Additional" Guests
+* Responding to an Event:
+ * Accepting as a Required Guest
+ * Rejecting as a Required Guest
+
 # Protractor Tests
 These tests will use Protractor, a front-end testing tool that can run entire scenarios. These tests assume the [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests) have been run.
 
