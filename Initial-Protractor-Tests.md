@@ -98,7 +98,7 @@ Field | Value
 `phone2` | 148
 `phone3` | 3369
 `phoneProvider` | AT&T
-`emailAddress` | capncook@heisenberg.com
+`emailAddress` | flynn@savewalterwhite.com
 `pmc` | email
 `admin` | false
 
