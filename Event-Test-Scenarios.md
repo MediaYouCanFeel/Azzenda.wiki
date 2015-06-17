@@ -9,7 +9,7 @@ These tests will use Protractor, a front-end testing tool that can run entire sc
 
 _Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests)
 
-We want to create an Event with a Fixed Date and 2 Required Users, meaning that we already know the date and time we want the event to take place and there will be two specific people required to attend. After ensuring we are logged in as Gustavo Fring, We create this Event with the following parameters:
+We want to create an Event with a Fixed Date and 2 Required Users, meaning that we already know the date and time we want the event to take place and there will be two specific people required to attend. After ensuring we are logged in as Gustavo Fring, we create this Event with the following parameters:
 
 Field | Value 
 ---|---
@@ -25,10 +25,31 @@ Field | Value
 
 This should send invitations to Walter White, Jesse Pinkman, and Gustavo Fring.
 
+***
+
+### Creating an Event (Fixed Date, Additional Users from One Group)
+
+_Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests)
+
+We want to create an Event with a Fixed Date and Additional Users, meaning that we already know the date and time we want the event to take place and we will be selecting guests from a pool. After ensuring we are logged in as Walter White, we create this Event with the following parameters:
+
+Field | Value 
+---|---
+`name` | Heisenberg's Annual Cook-a-thon
+`type` | Cooking Session
+`location` | RV
+`project` | Operation Crystal Blue
+`description` | It's that time of year again - get ready to get together and cook up some more crystal.
+`startDate` | November 15th, 2015
+`startTime` | 10:00 AM
+`host` | Walter White
+`additionalGuests` | 1 Meth Cook
+
+This should send invitations to Walter White and either Jesse Pinkman or Todd Alquist.
 
 ***
 
-### Creating an Event (Fixed Date, Required & Additional Guests)
+### Creating an Event (Fixed Date, Required & Additional Guests from One Group)
 
 _Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests)
 
