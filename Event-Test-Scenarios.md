@@ -69,3 +69,15 @@ Field | Value
 `additionalGuests` | 2 White Family Members
 
 This should send invitations to Walter White, Skyler White, and 2 of the 3 remaining White Family Members (Walter White Jr., Hank Schrader, and Marie Schrader).
+
+***
+
+### Responding to an Invite ("Time to Cook")
+
+_Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests), [Creating an Event (Fixed Date, 2 Required Users)](/MediaYouCanFeel/Azzenda/wiki/Event-Test-Scenarios#creating-an-event-fixed-date-2-required-users)
+
+We want to respond to the invitations for the "Time to Cook" Event. Both Walter White and Jesse Pinkman were invited by the host, Gustavo Fring.
+
+**Respond as Walter White (Yes)**: After logging in as Walter White, accept the invitation to "Time to Cook". Walter White should now appear as "Attending" on the Individual Events page for the Event. Gustavo Fring should have received an email noting that Walter White accepted the invitation.
+
+**Respond as Jesse Pinkman (No)**: After logging in as Jesse Pinkman, decline the invitation to "Time to Cook". Jesse Pinkman should now appear as "Not Attending" on the Individual Events page for the Event. Gustavo Fring should have received an email noting that Jesse Pinkman, a Required Guest, declined the invitation and provide options of either continuing the Event (as planned) without him, or trying to reschedule for a different time.
