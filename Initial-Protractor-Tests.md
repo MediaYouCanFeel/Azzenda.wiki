@@ -204,7 +204,7 @@ Create the following Projects:
 
 * Gus Fring's Meth Empire
 * Operation Crystal Blue
-* Cure Walt's Cancer
+* Save Walter White
 
 There should now be 3 Projects created.
 
