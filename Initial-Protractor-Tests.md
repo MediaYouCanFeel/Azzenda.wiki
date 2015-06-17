@@ -36,7 +36,7 @@ Field | Value
 `phoneProvider` | AT&T
 `emailAddress` | swhite@beneke.com
 `pmc` | email
-`admin` | false
+`admin` | true
 
 
 _Jesse Pinkman_
@@ -116,7 +116,7 @@ Field | Value
 `phoneProvider` | T-Mobile
 `emailAddress` | jmcgill@hhm.com
 `pmc` | email
-`admin` | false
+`admin` | true
 
 
 _Gustavo Fring_
