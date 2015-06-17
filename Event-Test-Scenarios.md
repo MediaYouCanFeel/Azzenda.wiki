@@ -5,7 +5,7 @@ These tests will use Protractor, a front-end testing tool that can run entire sc
 
 ***
 
-**Creating an Event (Fixed Date, 2 Required Users)**
+### Creating an Event (Fixed Date, 2 Required Users)
 
 _Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests)
 
@@ -28,7 +28,7 @@ This should send invitations to Walter White, Jesse Pinkman, and Gustavo Fring.
 
 ***
 
-**Creating an Event (Fixed Date, Required & Additional Guests)**
+### Creating an Event (Fixed Date, Required & Additional Guests)
 
 _Prerequisites_: [Initial Protractor Tests](/MediaYouCanFeel/Azzenda/wiki/Initial-Protractor-Tests)
 
