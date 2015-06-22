@@ -1,11 +1,25 @@
 [Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
 
-## [Build 0.4](/MediaYouCanFeel/Azzenda/wiki/Build-0.4) [UPCOMING]
+## [Build 0.5](/MediaYouCanFeel/Azzenda/wiki/Build-0.5) [UPCOMING]
 _alpha_
 
-**Release Date** (_planned_): 06/21/15
+**Release Date** (_planned_): 06/28/15
 
 **Main Changes** (_planned_): TBD
+
+
+## [Build 0.4](/MediaYouCanFeel/Azzenda/wiki/Build-0.4)
+_alpha_
+
+**Release Date** : 06/22/15
+
+**Main Changes** : 
+ * Various improvements/bug fixes for "Create Event" modal
+ * Created "Roster" page
+ * Added "roles" for Users ("Admin", etc.)
+ * Implemented better, searchable dropdowns
+ * Began implementation of "Create User" interface
+ * Installed Protractor (testing tool)
 
 
 ## [Build 0.3](/MediaYouCanFeel/Azzenda/wiki/Build-0.3)
