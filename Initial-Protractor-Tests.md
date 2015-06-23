@@ -15,7 +15,7 @@ Field | Value
 `phone2` | 555
 `phone3` | 1258
 `phoneProvider` | Sprint
-`emailAddress` | thecook@heisenberg.com
+`emailAddress` | heisenberg@graymatter.com
 `pmc` | email
 `admin` | true
 
