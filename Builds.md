@@ -18,6 +18,7 @@ _alpha_
  * Added User "Profile" pages
  * Made datetimes on "Individual Event" more readable (also added readable datetimes to "Events" list and Dashboard)
  * Added "roles" ("User" and "Admin")
+ * Added first Protractor tests
  * Minor bug fixes and improvements
 
 ## [Build 0.4](/MediaYouCanFeel/Azzenda/wiki/Build-0.4)
