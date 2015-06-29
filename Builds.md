@@ -1,19 +1,31 @@
 [Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
 
-## [Build 0.5](/MediaYouCanFeel/Azzenda/wiki/Build-0.5) [UPCOMING]
+## [Build 0.6](/MediaYouCanFeel/Azzenda/wiki/Build-0.6) [UPCOMING]
 _alpha_
 
-**Release Date** (_planned_): 06/28/15
+**Release Date** (_planned_): 07/05/15
 
 **Main Changes** (_planned_): TBD
 
 
+## [Build 0.5](/MediaYouCanFeel/Azzenda/wiki/Build-0.5) 
+_alpha_
+
+**Release Date**: 06/28/15
+
+**Main Changes**:
+ * Added the ability to create a User
+ * Added User "Profile" pages
+ * Made datetimes on "Individual Event" more readable (also added readable datetimes to "Events" list and Dashboard)
+ * Added "roles" ("User" and "Admin")
+ * Minor bug fixes and improvements
+
 ## [Build 0.4](/MediaYouCanFeel/Azzenda/wiki/Build-0.4)
 _alpha_
 
-**Release Date** : 06/22/15
+**Release Date**: 06/22/15
 
-**Main Changes** : 
+**Main Changes**: 
  * Various improvements/bug fixes for "Create Event" modal
  * Created "Roster" page
  * Added "roles" for Users ("Admin", etc.)
@@ -27,7 +39,7 @@ _alpha_
 
 **Release Date**: 06/14/15
 
-**Main Changes** : Added color scheme, completed "Create Event" modal, connected to Social Media accounts
+**Main Changes**: Added color scheme, completed "Create Event" modal, connected to Social Media accounts
 
 ## [Build 0.2](/MediaYouCanFeel/Azzenda/wiki/Build-0.2)
 _alpha_
