@@ -1,11 +1,27 @@
 [Azzenda](/MediaYouCanFeel/Azzenda)'s list of builds is as follows, with the most recent at the top:
 
-## [Build 0.6](/MediaYouCanFeel/Azzenda/wiki/Build-0.6) [UPCOMING]
+## [Build 0.8](/MediaYouCanFeel/Azzenda/wiki/Build-0.8) [UPCOMING]
 _alpha_
 
-**Release Date** (_planned_): 07/05/15
+**Release Date** (_planned_): 07/19/15
+**Main Changes** (_planned_): TBA
 
-**Main Changes** (_planned_): TBD
+## [Build 0.7](/MediaYouCanFeel/Azzenda/wiki/Build-0.7)
+_alpha_
+
+**Release Date** : 07/12/15
+
+**Main Changes** : 
+* Fixed a large number of bugs related to redirects when a User signed up/logged in/created a User/etc.
+* Wrote Protractor tests for creating Users and Groups
+* Added selection of multiple Groups for the "Create Event" modal
+* Added (working) "Create Group" and "Create Project" overlays
+* Numerous other minor bug fixes and enhancements
+## [Build 0.6](/MediaYouCanFeel/Azzenda/wiki/Build-0.6)
+_alpha_
+
+**Release Date** : N/A
+**Main Changes** : Build 0.6 was skipped due to several major bugs that took two weeks to fix.
 
 
 ## [Build 0.5](/MediaYouCanFeel/Azzenda/wiki/Build-0.5) 
