@@ -17,6 +17,7 @@ _alpha_
 * Added selection of multiple Groups for the "Create Event" modal
 * Added (working) "Create Group" and "Create Project" overlays
 * Numerous other minor bug fixes and enhancements
+
 ## [Build 0.6](/MediaYouCanFeel/Azzenda/wiki/Build-0.6)
 _alpha_
 
