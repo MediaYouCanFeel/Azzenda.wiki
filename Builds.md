@@ -3,8 +3,17 @@
 ## [Build 0.8](/MediaYouCanFeel/Azzenda/wiki/Build-0.8) [UPCOMING]
 _alpha_
 
-**Release Date** (_planned_): 07/19/15
+**Release Date** (_planned_): 07/26/15
 **Main Changes** (_planned_): TBA
+
+## [Build 0.8](/MediaYouCanFeel/Azzenda/wiki/Build-0.8)
+_alpha_
+
+**Release Date** : 07/19/15
+**Main Changes** :
+* Added "Messages" module main page
+* Discussed the design of the "Messages" module
+* Minor bug fixes
 
 ## [Build 0.7](/MediaYouCanFeel/Azzenda/wiki/Build-0.7)
 _alpha_
